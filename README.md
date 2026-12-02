@@ -16,11 +16,13 @@ O manual apresenta:
 - Estrutura do banco de dados Firebase;
 - Instruções para execução e verificação local.
 
+ ## 🌐 Acesse o projeto
+
+**[🚀 Acessar SaasBarber](https://saasbarber.netlify.app/)**
+
 ## 📄 Manual completo
 
-**[📖 Visualizar Manual de Uso e Documentação Técnica (PDF)](./Manual_Documentacao_SaasBarber_Revisado%20(1).pdf)**
-
-**[⬇️ Baixar Manual em PDF](./Manual_Documentacao_SaasBarber_Revisado%20(1).pdf)**
+**[⬇️ Baixar Manual e Visualizar Manual de Uso e Documentação técnica em PDF](./Manual_Documentacao_SaasBarber_Revisado%20(1).pdf)**
 
 ## 👨‍💻 Autores
 
